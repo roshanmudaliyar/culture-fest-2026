@@ -1,3 +1,4 @@
 Stall 1: Pizza Corner - Pizza and Pasta 
 Stall 2: Burger Hub - Burgers and Fries
 Stall 3: Sweet House - Cakes and Ice creams
+Stall 4: Coffee Point - Coffee and Cold Drinks
